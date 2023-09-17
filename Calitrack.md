@@ -12,9 +12,24 @@ Cette page devra se comporter comme un système de ticket pour les tâches
   </thead>
   <tbody>
     <tr>
-      <td> </td>
-      <td></td>
-      <td></td>
+      <td> 001 </td>
+      <td>Création des couches DAO et Repository</td>
+      <td>1j</td>
+    </tr>
+    <tr>
+      <td> 002 </td>
+      <td>Mise en place des couches interface services</td>
+      <td>1j</td>
+    </tr>
+    <tr>
+      <td> 003 </td>
+      <td>Implémentation des service et Mise en place des couches controller</td>
+      <td>1.5j</td>
+    </tr>
+     <tr>
+      <td> 004 </td>
+      <td>Mise en place des vues</td>
+      <td>1.5j</td>
     </tr>
   </tbody>
 </table>
