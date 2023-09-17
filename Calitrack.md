@@ -1,6 +1,6 @@
 <h2>Page de suivi de évolutions</h2>
-<div>
-Cette page devra se comporter comme un système de ticket pour les tâches
+<div style='top:5px;Bottom:5px'>
+Cette page devra se comporter comme un système de ticket pour les tâches.
 </div>
 <table>
   <thead>
